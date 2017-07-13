@@ -8,3 +8,4 @@
 ## Authentication service
 
 - [https://auth.docker.io/token](https://auth.docker.io/token) : May request a new JSON access token
+- Request new token with curl : `curl -X GET https://auth.docker.io/token | jq`
