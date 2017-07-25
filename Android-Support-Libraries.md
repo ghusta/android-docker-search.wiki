@@ -24,3 +24,7 @@ allprojects {
     }
 }
 ```
+
+# Check latest version
+
+For example for **com/android/support/appcompat-v7**, you can check the latest version by following [this link](https://dl.google.com/dl/android/maven2/com/android/support/appcompat-v7/maven-metadata.xml).
