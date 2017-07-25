@@ -1,0 +1,26 @@
+# References
+- [Support Library](https://developer.android.com/topic/libraries/support-library/)
+- [Support Library Packages](https://developer.android.com/topic/libraries/support-library/packages.html) : list of libraries
+- [Support Library Setup](https://developer.android.com/topic/libraries/support-library/setup.html)
+
+# Potential issues
+- [Could not find com.android.support:appcompat-v7:25.3.1](https://stackoverflow.com/questions/44213176/could-not-find-com-android-supportappcompat-v725-3-1/44575750#44575750) : my answer
+
+# Setup
+From now on : 
+
+    The support libraries are now available through Google's Maven repository. 
+    You do not need to download the support repository from the SDK Manager.
+
+Configure the access to Google's Maven repository like this in _<PROJECT_ROOT>/build.gradle_ : 
+
+```groovy
+allprojects {
+    repositories {
+        jcenter()
+        maven {
+            url "https://maven.google.com"
+        }
+    }
+}
+```
