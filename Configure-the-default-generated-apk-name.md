@@ -1,3 +1,8 @@
+## Problem
+
+Default generated apk file names are _app-debug.apk_ or _app-release.apk_.  
+It would be better to customize it, including the version name.
+
 ## Solution
 
 ```groovy
