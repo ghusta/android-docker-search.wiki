@@ -12,15 +12,13 @@ From now on :
     The support libraries are now available through Google's Maven repository. 
     You do not need to download the support repository from the SDK Manager.
 
-Configure the access to Google's Maven repository like this in _<PROJECT_ROOT>/build.gradle_ : 
+Configure the access to [Google's Maven repository](https://developer.android.com/studio/build/dependencies.html#google-maven) like this in _<PROJECT_ROOT>/build.gradle_ : 
 
 ```groovy
 allprojects {
     repositories {
+        google()
         jcenter()
-        maven {
-            url "https://maven.google.com"
-        }
     }
 }
 ```
