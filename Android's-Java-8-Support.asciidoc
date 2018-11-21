@@ -1,0 +1,4 @@
+References : 
+
+* https://developer.android.com/studio/write/java8-support#supported_features[Supported Java 8 language features and APIs] (developer.android.com)
+* Blog from jakewharton.com : https://jakewharton.com/androids-java-8-support/[Android's Java 8 Support]
