@@ -11,5 +11,6 @@ we will need API 24 (see https://developer.android.com/reference/java/util/Compa
 
 References : 
 
-* https://developer.android.com/studio/write/java8-support#supported_features[Supported Java 8 language features and APIs] (developer.android.com)
+* https://android-developers.googleblog.com/2017/04/java-8-language-features-support-update.html[Java 8 Language Features Support Update] (developer.android.com, April 2017)
+* https://developer.android.com/studio/write/java8-support#supported_features[Supported Java 8 language features and APIs] (developer.android.com, August 2017)
 * Blog from jakewharton.com : https://jakewharton.com/androids-java-8-support/[Android's Java 8 Support]
